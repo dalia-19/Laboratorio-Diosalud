@@ -60,4 +60,4 @@ Medicamentos con más de 2000 unidades vendidas:
 | Omeprazol DioSalud 20 mg Cápsulas Gastrorresistentes | 2468 |
 
 ## Autoría
-Dalia Boñaho Bocochi, proyecto académico en equipo, 2026.
+Dalia Boñaho Bocochi, Emely Muñoz Paredes, proyecto académico en equipo, 2026.
