@@ -59,5 +59,18 @@ Medicamentos con más de 2000 unidades vendidas:
 | Paracetamol DioSalud 500 mg Comprimidos | 2996 |
 | Omeprazol DioSalud 20 mg Cápsulas Gastrorresistentes | 2468 |
 
+## 👩‍💻 Mi contribución al proyecto
+
+Aunque LAB.DIOSALUD fue presentado como un proyecto académico en equipo, asumí la responsabilidad del desarrollo técnico, realizando las siguientes tareas:
+
+- **Diseño de la base de datos:** Diseño y creación de una base de datos relacional en SQL Server.
+- **Implementación de tablas:** Creación de 12 tablas, definiendo claves primarias, claves foráneas y relaciones entre entidades.
+- **Desarrollo de consultas SQL:** Elaboración de consultas para la gestión y el análisis de medicamentos, proveedores, pedidos, ventas e inventario.
+- **Integración con Python:** Conexión de SQL Server con Python mediante `pyodbc` y ejecución de consultas parametrizadas.
+- **Documentación técnica:** Elaboración de la documentación del proyecto, incluyendo la estructura de la base de datos, las consultas y su integración con Python.
+
 ## Autoría
 Dalia Boñaho Bocochi, Emely Muñoz Paredes, proyecto académico en equipo, 2026.
+
+
+
